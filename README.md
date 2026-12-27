@@ -2,7 +2,7 @@
 
 Computer engineering student in Istanbul. I build AI tools and a chess engine.
 
-<a href="https://github.com/Yagiz-Tyl/agent-caravan"><img src="https://raw.githubusercontent.com/Yagiz-Tyl/agent-caravan/main/media/horizon.gif" width="100%" alt="Agent Caravan: a giant tortoise and a whale carry small cities toward a sunset"></a>
+<a href="https://yagiz-tyl.github.io/agent-caravan/"><img src="https://raw.githubusercontent.com/Yagiz-Tyl/agent-caravan/main/media/caravan.webp" width="100%" alt="Agent Caravan: six giant animals walk through the sea with small cities on their backs"></a>
 
 | Project | What it does |
 |---|---|
