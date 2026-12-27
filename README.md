@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Yağız
 
-<!--
-**Yagiz-Tyl/Yagiz-Tyl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student in Istanbul. I build AI tools and a chess engine.
 
-Here are some ideas to get you started:
+<a href="https://github.com/Yagiz-Tyl/agent-caravan"><img src="https://raw.githubusercontent.com/Yagiz-Tyl/agent-caravan/main/media/horizon.gif" width="100%" alt="Agent Caravan: a giant tortoise and a whale carry small cities toward a sunset"></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does |
+|---|---|
+| **[Agent Caravan](https://github.com/Yagiz-Tyl/agent-caravan)** | Shows your Claude Code agents at work in a live 3D world. [Try it in the browser](https://yagiz-tyl.github.io/agent-caravan/) |
+| **[Chat Folders](https://github.com/Yagiz-Tyl/chat-folders)** | Chrome extension that keeps ChatGPT and Claude chats in one set of folders |
+| **[Use My Tokens](https://github.com/Yagiz-Tyl/use-my-tokens)** | Claude skill that improves your project overnight and leaves a morning report |
+| **[Vezir](https://github.com/Yagiz-Tyl/Vezir)** | Chess engine written from scratch in C, with its own neural network. [Play it on Lichess](https://lichess.org/@/VezirBOT) |
+| **[Ders Notu Botu](https://github.com/Yagiz-Tyl/ders-notu-botu)** | Telegram bot that summarizes lecture notes in Turkish |
+
+Contact: yagizztuylu@gmail.com
